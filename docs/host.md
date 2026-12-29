@@ -1,6 +1,10 @@
 # Questie tracker host contract
 
-NEXT! for Questie 1.0.0 targets WoW Forever (interface 16001). The plugin registers `jacknine.next.questie` for `tracker:questie` with NextConnectAPI 1.0. The optional host is the full Questie addon. QuestieDB alone provides no tracker.
+NEXT! for Questie 1.0.0 registers `jacknine.next.questie` for `tracker:questie` with NextConnectAPI 1.0. The optional host is the full Questie addon. QuestieDB alone provides no tracker.
+
+**Client preview** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+The Vanilla, TBC, Mists and Forever TOCs all load the tracker. Verify scrolling, row recycling and scaling with the tracker enabled.
 
 ## Source pin
 

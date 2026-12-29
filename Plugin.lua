@@ -17,7 +17,7 @@ end
 handle, reason = api.RegisterPlugin({
     id = id, logicalSourceId = "tracker:questie",
     title = "Questie", version = "1.0.0", apiMajor = 1, minApiMinor = 0,
-    interfaces = {16001}, upstream = {"Questie"}, capabilities = {"trackerOverlay"},
+    interfaces = {16001, 11509, 20506, 50504}, upstream = {"Questie"}, capabilities = {"trackerOverlay"},
     settings = {
         offset = {kind = "integer", scope = "account", default = 35, min = -240, max = 240},
     },

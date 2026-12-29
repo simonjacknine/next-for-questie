@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 11509, 20506, 50504
 ## Title: NEXT! for Questie
 ## Category: Quests
 ## Notes: Target quest objectives from the Questie tracker with NEXT!.

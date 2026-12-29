@@ -165,7 +165,7 @@ def test_registration_is_inert_and_declares_only_the_forever_overlay(client):
         assert(meta.id=="jacknine.next.questie" and meta.logicalSourceId=="tracker:questie")
         assert(meta.apiMajor==1 and meta.minApiMinor==0 and meta.version=="1.0.0")
         assert(meta.title=="Questie" and #meta.upstream==1 and meta.upstream[1]=="Questie")
-        assert(#meta.interfaces==1 and meta.interfaces[1]==16001)
+        assert(table.concat(meta.interfaces, ", ") == "16001, 11509, 20506, 50504")
         assert(#meta.capabilities==1 and meta.capabilities[1]=="trackerOverlay")
         local s=meta.settings.offset
         assert(s.scope=="account" and s.kind=="integer" and s.default==35 and s.min==-240 and s.max==240)

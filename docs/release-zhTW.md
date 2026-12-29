@@ -4,5 +4,5 @@
 
 ### Important
 
-- 若要在 WoW Forever 中試用此插件，請一併安裝 **NEXT! 2.0** 和 **NEXT! Connect**。
+- 請一併安裝 **NEXT! 2.0**、**NEXT! Connect** 和此插件。 (WoW Forever, Classic Era, TBC Anniversary, Mists Classic)
 - 啟用 **Questie** 後，即可直接從任務追蹤欄選取任務目標。
